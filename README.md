@@ -1,6 +1,6 @@
 ## About me
 
-I am a programmer from Indonesia. I love making things from scratch for learning and fun.
+I am a programmer from Indonesia. I love making things from scratch for learning and fun. I'm particularly interested in statistical and systems programming. 
 
 ### Big WIPs
 
