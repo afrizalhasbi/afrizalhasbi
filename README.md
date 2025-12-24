@@ -5,7 +5,7 @@ I am a programmer from Indonesia. I love making things from scratch for learning
 ### Tiny projects
 - `zalvus` : A load testing utility in Go.
 
-### Abandoned :(
+### Discontinued :(
 - `Zalstats.jl` : A statistics and machine learning library written in Julia from scratch.
 - `Imba` : An image processing library in Rust.
   
